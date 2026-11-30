@@ -1,0 +1,38 @@
+
+# Data manipulation
+pandas
+numpy
+pyarrow
+
+# Dataset acquisition
+datasets
+
+# Exploratory Data Analysis
+matplotlib
+seaborn
+wordcloud
+
+# NLP and embeddings
+nltk
+gensim
+
+# Deep Learning
+tensorflow
+
+# Machine Learning utilities
+scikit-learn
+
+# Visualization
+plotly
+
+# Deployment
+streamlit
+
+# Configuration and serialization
+pyyaml
+joblib
+
+# Development and testing
+jupyter
+ipykernel
+pytest
