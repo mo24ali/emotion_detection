@@ -1,0 +1,27 @@
+{
+    "seed": 42,
+    "vocab_size": 10000,
+    "actual_vocab_size": 10000,
+    "max_length": 41,
+    "oov_token": "<OOV>",
+    "padding_type": "post",
+    "truncating_type": "post",
+    "text_column": "text",
+    "label_column": "label",
+    "label_mapping": {
+        "0": "sadness",
+        "1": "joy",
+        "2": "love",
+        "3": "anger",
+        "4": "fear",
+        "5": "surprise"
+    },
+    "class_weights": {
+        "0": 0.5538743091008819,
+        "1": 0.4858257080206878,
+        "2": 2.233021475653838,
+        "3": 1.1998606128464684,
+        "4": 1.5034931997136722,
+        "5": 5.268335507173673
+    }
+}
