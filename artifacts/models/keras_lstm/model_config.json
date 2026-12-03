@@ -1,0 +1,19 @@
+{
+    "architecture": "Keras Embedding + LSTM",
+    "embedding": {
+        "input_dim": 10000,
+        "output_dim": 128,
+        "mask_zero": true,
+        "initialization": "random",
+        "trainable": true
+    },
+    "lstm_units": 64,
+    "dropout": 0.3,
+    "num_classes": 6,
+    "max_length": 41,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "sparse_categorical_crossentropy",
+    "batch_size": 32,
+    "epochs_requested": 15
+}
