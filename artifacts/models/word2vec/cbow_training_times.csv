@@ -1,0 +1,3 @@
+model,training_time_seconds
+CBOW + SimpleRNN,362.3513479232788
+CBOW + LSTM,698.0325639247894
